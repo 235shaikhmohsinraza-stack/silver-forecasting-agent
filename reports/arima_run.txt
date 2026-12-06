@@ -1,0 +1,35 @@
+/home/raza/silver-forecasting-agent/.venv/lib/python3.12/site-packages/statsmodels/tsa/statespace/mlemodel.py:679: EstimationWarning: Non-stationary starting autoregressive parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+/home/raza/silver-forecasting-agent/.venv/lib/python3.12/site-packages/statsmodels/tsa/statespace/mlemodel.py:679: EstimationWarning: Non-invertible starting MA parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+/home/raza/silver-forecasting-agent/.venv/lib/python3.12/site-packages/statsmodels/tsa/statespace/mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+Training rows: 5274
+Testing rows: 1319
+ARIMA(0,1,0) - AIC: 5465.29 - Converged: True
+ARIMA(0,1,1) - AIC: 5464.00 - Converged: True
+ARIMA(0,1,2) - AIC: 5465.87 - Converged: True
+ARIMA(1,1,0) - AIC: 5463.97 - Converged: True
+ARIMA(1,1,1) - AIC: 5465.94 - Converged: True
+ARIMA(1,1,2) - AIC: 5462.94 - Converged: True
+ARIMA(2,1,0) - AIC: 5465.90 - Converged: True
+ARIMA(2,1,1) - AIC: 5467.89 - Converged: True
+ARIMA(2,1,2) - AIC: 5457.57 - Converged: False
+
+----- BEST ARIMA MODEL -----
+Best Order: (1, 1, 2)
+Best AIC: 5462.935973325688
+
+----- MODEL EVALUATION -----
+MAE: 12.575527698763768
+RMSE: 21.323311784634626
+MAPE: 25.068217131788362 %
+
+Forecast graph saved successfully!
+
+----- LJUNG-BOX TEST -----
+      lb_stat  lb_pvalue
+10  13.875560   0.178744
+20  37.619163   0.009853
+
+Residual diagnostic graphs saved!

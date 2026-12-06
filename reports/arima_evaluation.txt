@@ -1,0 +1,41 @@
+SILVER PRICE FORECASTING
+ARIMA MODEL EVALUATION REPORT
+
+Dataset: silver_clean.csv
+Total observations: 6593
+
+TRAIN TEST SPLIT
+Training rows: 5274
+Testing rows: 1319
+
+STATIONARITY
+Original data: Non-Stationary
+First Differencing: Stationary
+Differencing order: 1
+
+SELECTED MODEL
+ARIMA(1,1,2)
+Best AIC: 5462.93597
+Model convergence: True
+
+FORECAST EVALUATION
+MAE: 12.57553
+RMSE: 21.32331
+MAPE: 25.06822 %
+
+RESIDUAL DIAGNOSTICS
+Ljung-Box Lag 10: 0.178744
+Ljung-Box Lag 20: 0.009853
+
+CONCLUSION
+ARIMA forecasting successfully completed.
+Residual autocorrelation remains at lag 20.
+Further model improvement is required.
+
+Generated files:
+arima_forecast.png
+arima_acf.png
+arima_pacf.png
+arima_residuals.png
+arima_residual_distribution.png
+arima_run.txt
